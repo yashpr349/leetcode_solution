@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/yashpr349/leetcode_solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yashpr349/leetcode_solution/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/yashpr349/leetcode_solution/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/yashpr349/leetcode_solution/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashpr349/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1094-car-pooling](https://github.com/yashpr349/leetcode_solution/tree/master/1094-car-pooling) |
 | [1929-concatenation-of-array](https://github.com/yashpr349/leetcode_solution/tree/master/1929-concatenation-of-array) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/yashpr349/leetcode_solution/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashpr349/leetcode_solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/yashpr349/leetcode_solution/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/yashpr349/leetcode_solution/tree/master/0704-binary-search) |
 ## Math
 |  |
 | ------- |
