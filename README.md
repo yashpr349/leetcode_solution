@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/yashpr349/leetcode_solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/yashpr349/leetcode_solution/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashpr349/leetcode_solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0179-largest-number](https://github.com/yashpr349/leetcode_solution/tree/master/0179-largest-number) |
 | [0268-missing-number](https://github.com/yashpr349/leetcode_solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yashpr349/leetcode_solution/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/yashpr349/leetcode_solution/tree/master/0485-max-consecutive-ones) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/yashpr349/leetcode_solution/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/yashpr349/leetcode_solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/yashpr349/leetcode_solution/tree/master/0075-sort-colors) |
+| [0179-largest-number](https://github.com/yashpr349/leetcode_solution/tree/master/0179-largest-number) |
 | [0268-missing-number](https://github.com/yashpr349/leetcode_solution/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/yashpr349/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1094-car-pooling](https://github.com/yashpr349/leetcode_solution/tree/master/1094-car-pooling) |
@@ -116,9 +118,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/yashpr349/leetcode_solution/tree/master/0011-container-with-most-water) |
+| [0179-largest-number](https://github.com/yashpr349/leetcode_solution/tree/master/0179-largest-number) |
 ## String
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/yashpr349/leetcode_solution/tree/master/0179-largest-number) |
 | [0344-reverse-string](https://github.com/yashpr349/leetcode_solution/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/yashpr349/leetcode_solution/tree/master/1844-replace-all-digits-with-characters) |
 ## Heap (Priority Queue)
